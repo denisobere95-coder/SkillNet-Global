@@ -1,0 +1,6 @@
+{
+  "name": "SkillNet Global",
+  "description": "Global Skills & Employment Network with AI CV Builder, Interview Coach, Verification & Jobs",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
